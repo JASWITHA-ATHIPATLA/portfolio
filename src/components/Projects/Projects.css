@@ -1,0 +1,101 @@
+.projects {
+  background: var(--color-surface);
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+.project-card {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow var(--transition);
+}
+
+.project-card:nth-child(odd):hover {
+  transform: translateY(-8px) rotate(-1deg) scale(1.015);
+  box-shadow: var(--shadow-lg);
+}
+
+.project-card:nth-child(even):hover {
+  transform: translateY(-8px) rotate(1deg) scale(1.015);
+  box-shadow: var(--shadow-lg);
+}
+
+.project-card__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.project-card__icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  background: var(--color-violet-50);
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  transition: transform var(--transition);
+}
+
+.project-card:hover .project-card__icon {
+  animation: wiggle 0.5s ease;
+}
+
+.project-card__title {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.project-card__desc {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-4);
+  flex-grow: 1;
+}
+
+.project-card__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: var(--space-4);
+}
+
+.project-card__stack span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-violet-700);
+  background: var(--color-violet-50);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+}
+
+.project-card__actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+@media (max-width: 800px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .project-card__actions {
+    flex-direction: column;
+  }
+
+  .project-card__actions .btn {
+    justify-content: center;
+  }
+}

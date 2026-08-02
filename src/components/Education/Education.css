@@ -1,0 +1,64 @@
+.education {
+  background: var(--color-surface);
+}
+
+.education__grid {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 720px;
+}
+
+.education-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow var(--transition);
+}
+
+.education-card:hover {
+  transform: translateY(-5px) rotate(-0.6deg) scale(1.01);
+  box-shadow: var(--shadow-md);
+}
+
+.education-card:hover .education-card__icon {
+  animation: wiggle 0.5s ease;
+}
+
+.education-card__icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  background: var(--color-violet-50);
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.education-card__degree {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.education-card__school {
+  color: var(--color-text-muted);
+  font-size: 0.94rem;
+  margin-bottom: var(--space-2);
+}
+
+.education-card__badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-violet-700);
+  background: var(--color-violet-50);
+  border: 1px solid var(--color-violet-200);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+}

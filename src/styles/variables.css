@@ -1,0 +1,55 @@
+:root {
+  /* Color palette — white & violet theme */
+  --color-bg: #ffffff;
+  --color-surface: #faf8ff;
+  --color-surface-alt: #f3effd;
+  --color-border: #e8e2fb;
+
+  --color-violet-50: #f5f2ff;
+  --color-violet-100: #ede7fd;
+  --color-violet-200: #d9cbfa;
+  --color-violet-400: #9166f5;
+  --color-violet-500: #7c4df0;
+  --color-violet-600: #6633e0;
+  --color-violet-700: #5424b8;
+  --color-violet-900: #2e1466;
+
+  --color-text: #201a35;
+  --color-text-muted: #635c78;
+  --color-text-faint: #9a92b0;
+
+  --gradient-violet: linear-gradient(135deg, #7c4df0 0%, #a06bff 50%, #6633e0 100%);
+  --gradient-sunny: linear-gradient(135deg, #ffb84d 0%, #ff8fb1 100%);
+
+  /* Playful accent pops — used sparingly for stickers, badges, blobs */
+  --color-accent-yellow: #ffc93c;
+  --color-accent-coral: #ff7d7d;
+  --color-accent-mint: #4bd0a0;
+  --color-accent-sky: #4fb6ff;
+
+  /* Typography */
+  --font-display: "Fredoka", "Sora", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  /* Spacing scale */
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.2rem;
+  --space-4: 1.6rem;
+  --space-5: 2.4rem;
+  --space-6: 3.2rem;
+  --space-7: 4.8rem;
+  --space-8: 6.4rem;
+
+  /* Radii & shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 2px 8px rgba(76, 43, 158, 0.06);
+  --shadow-md: 0 8px 24px rgba(76, 43, 158, 0.1);
+  --shadow-lg: 0 16px 40px rgba(76, 43, 158, 0.14);
+
+  --max-width: 1160px;
+  --transition: 0.25s ease;
+}

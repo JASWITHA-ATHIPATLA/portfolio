@@ -1,0 +1,115 @@
+.timeline {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-left: 2px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 27px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-violet-200), var(--color-border));
+}
+
+.timeline__item {
+  position: relative;
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.timeline__item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline__marker {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--gradient-violet);
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  box-shadow: var(--shadow-sm);
+  border: 4px solid #fff;
+}
+
+.timeline__card {
+  flex: 1;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.timeline__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.timeline__period {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-violet-600);
+  background: var(--color-violet-50);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: var(--space-2);
+}
+
+.timeline__role {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.timeline__org {
+  color: var(--color-violet-600);
+  font-weight: 600;
+  font-size: 0.92rem;
+  margin-bottom: var(--space-2);
+}
+
+.timeline__points {
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+}
+
+.timeline__points li {
+  position: relative;
+  padding-left: 1.1rem;
+  margin-bottom: 0.35rem;
+}
+
+.timeline__points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-violet-400);
+}
+
+@media (max-width: 560px) {
+  .timeline::before {
+    left: 21px;
+  }
+
+  .timeline__marker {
+    width: 44px;
+    height: 44px;
+    font-size: 1.1rem;
+  }
+}
