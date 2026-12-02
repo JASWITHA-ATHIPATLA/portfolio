@@ -2,22 +2,25 @@ import "./Projects.css";
 
 const PROJECTS = [
   {
-    title: "Expense Tracker",
-    icon: "💰",
-    description:
-      "A full-stack expense management app to log, categorize, and visualize daily spending, with authentication and a clean dashboard for tracking budgets over time.",
-    stack: ["React", "Node.js", "Express", "MongoDB", "JWT"],
-    github: "https://github.com/",
-    demo: "https://vercel.com/",
+    title: "Blogify",
+    icon: "✍️",
+    description: "A blogging project for creating and sharing posts.",
+    github: "https://github.com/JASWITHA-ATHIPATLA/Blogify",
+    demo: "https://blogifyvitapacin.vercel.app/",
   },
   {
-    title: "Debt Simplified",
-    icon: "🤝",
-    description:
-      "A group expense splitter that simplifies who-owes-whom among friends by minimizing the total number of transactions needed to settle shared expenses.",
-    stack: ["React", "Node.js", "Express", "MongoDB", "REST APIs"],
-    github: "https://github.com/",
-    demo: "https://vercel.com/",
+    title: "NutriCheck",
+    icon: "🥗",
+    description: "A nutrition-focused project with a live web app.",
+    github: "https://github.com/JASWITHA-ATHIPATLA/NutriCheck",
+    demo: "https://nutricheck-rho.vercel.app/",
+  },
+  {
+    title: "NPL Project",
+    icon: "🧠",
+    description: "Explore the live project and its source code.",
+    github: "https://github.com/JASWITHA-ATHIPATLA/NPL-project",
+    demo: "https://npl-project-scqx-lac.vercel.app/",
   },
 ];
 
@@ -28,8 +31,8 @@ const Projects = () => {
         <span className="section-eyebrow">🚀 Projects</span>
         <h2 className="section-title">Things I've built</h2>
         <p className="section-subtitle">
-          A couple of projects where I turned everyday problems — tracking
-          expenses, splitting bills — into working full-stack applications.
+          A selection of my projects, with links to their live demos and source
+          code.
         </p>
 
         <div className="projects__grid">
@@ -41,12 +44,6 @@ const Projects = () => {
               </div>
 
               <p className="project-card__desc">{project.description}</p>
-
-              <div className="project-card__stack">
-                {project.stack.map((tech) => (
-                  <span key={tech}>{tech}</span>
-                ))}
-              </div>
 
               <div className="project-card__actions">
                 <a

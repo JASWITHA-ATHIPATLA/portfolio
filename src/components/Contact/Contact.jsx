@@ -33,7 +33,21 @@ const Contact = () => {
               <span>📧</span>
               <div>
                 <p className="contact__detail-label">Email</p>
-                <p className="contact__detail-value">jaswitha.athipatla@example.com</p>
+                <a
+                  className="contact__detail-value"
+                  href="mailto:JaswithaAthipatla@gmail.com"
+                >
+                  JaswithaAthipatla@gmail.com
+                </a>
+              </div>
+            </div>
+            <div className="contact__detail">
+              <span>📞</span>
+              <div>
+                <p className="contact__detail-label">Phone</p>
+                <a className="contact__detail-value" href="tel:+918019479488">
+                  (+91) 80194 79488
+                </a>
               </div>
             </div>
             <div className="contact__detail">

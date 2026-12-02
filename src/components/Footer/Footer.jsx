@@ -1,10 +1,10 @@
 import "./Footer.css";
 
 const SOCIALS = [
-  { label: "GitHub", href: "https://github.com/" },
-  { label: "LinkedIn", href: "https://linkedin.com/" },
-  { label: "LeetCode", href: "https://leetcode.com/" },
-  { label: "Email", href: "mailto:jaswitha.athipatla@example.com" },
+  { label: "GitHub", href: "https://github.com/JASWITHA-ATHIPATLA" },
+  { label: "LinkedIn", href: "https://linkedin.com/in/jaswitha-athipatla" },
+  { label: "LeetCode", href: "https://leetcode.com/u/ATHIPATLAJASWI" },
+  { label: "Email", href: "mailto:JaswithaAthipatla@gmail.com" },
 ];
 
 const Footer = () => {

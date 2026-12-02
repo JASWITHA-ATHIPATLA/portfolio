@@ -40,7 +40,7 @@ const Hero = () => {
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/jaswitha-athipatla/"
+              href="https://linkedin.com/in/jaswitha-athipatla"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
@@ -48,7 +48,7 @@ const Hero = () => {
               LinkedIn
             </a>
             <a
-              href="https://leetcode.com/u/YVzB8QpJi2/"
+              href="https://leetcode.com/u/ATHIPATLAJASWI"
               target="_blank"
               rel="noreferrer"
               aria-label="LeetCode"

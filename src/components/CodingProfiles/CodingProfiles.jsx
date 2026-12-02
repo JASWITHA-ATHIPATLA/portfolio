@@ -11,16 +11,16 @@ const PROFILES = [
   {
     icon: "🧩",
     name: "LeetCode",
-    handle: "@jaswitha",
+    handle: "@ATHIPATLAJASWI",
     description: "DSA practice & problem-solving streak",
-    link: "https://leetcode.com/u/YVzB8QpJi2/",
+    link: "https://leetcode.com/u/ATHIPATLAJASWI",
   },
   {
     icon: "🔗",
     name: "LinkedIn",
     handle: "Jaswitha Athipatla",
     description: "Professional network & career updates",
-    link: "https://www.linkedin.com/in/jaswitha-athipatla/",
+    link: "https://linkedin.com/in/jaswitha-athipatla",
   },
 ];
 
