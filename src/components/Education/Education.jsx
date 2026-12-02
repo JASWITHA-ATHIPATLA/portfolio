@@ -5,7 +5,6 @@ const EDUCATION = [
     icon: "🎓",
     degree: "B.Tech in Computer Science and Business Systems (CSBS)",
     school: "VIT-AP University",
-    detail: "CGPA: 8.92 / 10",
   },
 ];
 
@@ -27,7 +26,6 @@ const Education = () => {
               <div>
                 <h3 className="education-card__degree">{edu.degree}</h3>
                 <p className="education-card__school">{edu.school}</p>
-                <span className="education-card__badge">{edu.detail}</span>
               </div>
             </div>
           ))}

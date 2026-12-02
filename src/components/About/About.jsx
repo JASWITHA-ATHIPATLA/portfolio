@@ -2,7 +2,6 @@ import "./About.css";
 
 const HIGHLIGHTS = [
   { icon: "🎓", label: "B.Tech CSBS", value: "VIT-AP University" },
-  { icon: "⭐", label: "CGPA", value: "" },
   { icon: "💻", label: "Focus", value: "MERN Stack" },
   { icon: "🏆", label: "Open Source", value: "GSSoC'25 Contributor" },
 ];
