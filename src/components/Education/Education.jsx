@@ -6,6 +6,18 @@ const EDUCATION = [
     degree: "B.Tech in Computer Science and Business Systems (CSBS)",
     school: "VIT-AP University",
   },
+  {
+    icon: "📘",
+    degree: "XII – State Board (MPC)",
+    school: "Narayana Junior College",
+    detail: "2023 · 96.9%",
+  },
+  {
+    icon: "📚",
+    degree: "X – State Board",
+    school: "Ratnam High School",
+    detail: "2021",
+  },
 ];
 
 const Education = () => {
@@ -26,6 +38,9 @@ const Education = () => {
               <div>
                 <h3 className="education-card__degree">{edu.degree}</h3>
                 <p className="education-card__school">{edu.school}</p>
+                {edu.detail && (
+                  <span className="education-card__badge">{edu.detail}</span>
+                )}
               </div>
             </div>
           ))}
