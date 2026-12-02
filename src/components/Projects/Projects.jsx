@@ -2,6 +2,24 @@ import "./Projects.css";
 
 const PROJECTS = [
   {
+    title: "Expense Tracker",
+    icon: "💰",
+    description:
+      "A full-stack expense management app to log, categorize, and visualize daily spending, with authentication and a clean dashboard for tracking budgets over time.",
+    stack: ["React", "Node.js", "Express", "MongoDB", "JWT"],
+    github: "https://github.com/",
+    demo: "https://vercel.com/",
+  },
+  {
+    title: "Debt Simplified",
+    icon: "🤝",
+    description:
+      "A group expense splitter that simplifies who-owes-whom among friends by minimizing the total number of transactions needed to settle shared expenses.",
+    stack: ["React", "Node.js", "Express", "MongoDB", "REST APIs"],
+    github: "https://github.com/",
+    demo: "https://vercel.com/",
+  },
+  {
     title: "Blogify",
     icon: "✍️",
     description: "A blogging project for creating and sharing posts.",
@@ -44,6 +62,14 @@ const Projects = () => {
               </div>
 
               <p className="project-card__desc">{project.description}</p>
+
+              {project.stack && (
+                <div className="project-card__stack">
+                  {project.stack.map((tech) => (
+                    <span key={tech}>{tech}</span>
+                  ))}
+                </div>
+              )}
 
               <div className="project-card__actions">
                 <a
